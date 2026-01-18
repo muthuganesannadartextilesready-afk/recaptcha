@@ -1,32 +1,29 @@
 {
-  "name": "re-captcha",
-  "version": "1.0.1",
+  "name": "google-recaptcha",
+  "version": "1.0.0",
+  "description": "A Polymer reCaptcha component",
   "keywords": [
     "recaptcha",
     "polymer",
     "web-components"
   ],
-  "main": "re-captcha.html",
+  "authors": [
+    "Cyril Balit <cbalit@gmail.com>",
+    "The Polymer Authors"
+  ],
+  "main": "google-recaptcha.html",
   "dependencies": {
-    "polymer": "Polymer/polymer#^0.5.1",
-    "core-elements": "Polymer/core-elements#^0.5.1",
-    "paper-elements": "Polymer/paper-elements#^0.5.1"
+    "polymer": "Polymer/polymer#^1.0.0"
   },
   "devDependencies": {
-    "web-component-tester": "Polymer/web-component-tester#^2.0.0-rc1"
+    "web-component-tester": "*",
+    "iron-component-page": "PolymerElements/iron-component-page#^1.0.0"
   },
-  "homepage": "https://github.com/cbalit/re-captcha",
-  "authors": [
-    "Cyril Balit <cbalit@gmail.com>"
-  ],
-  "description": "A Polymer reCaptcha component",
-  "license": "MIT",
+  "homepage": "https://github.com/GoogleWebComponents/google-recaptcha",
+  "license": "Apache-2",
   "ignore": [
-    "**/.*",
-    "node_modules",
-    "bower_components",
-    "../",
-    "test",
-    "tests"
+    "/.*",
+    "/test/",
+    "/demo/"
   ]
 }

@@ -1,6 +1,7 @@
-describe('re-captcha BASIC JS', function () {
-  var myEl;
+'use strict';
 
+describe('google-recaptcha BASIC JS', function () {
+  var myEl = null;
 
   beforeEach(function () {
     myEl = Utils.createReCaptcha();
@@ -145,7 +146,7 @@ describe('re-captcha BASIC JS', function () {
 
   describe('Events', function () {
     it('should save the response', function () {
-      myEl.responseHandler('response');
+      myEl._responseHandler('response');
       expect(myEl.response).to.equal('response');
     });
 
@@ -155,7 +156,7 @@ describe('re-captcha BASIC JS', function () {
         expect(event.detail.response).to.equal('response');
         done();
       });
-      myEl.responseHandler('response');
+      myEl._responseHandler('response');
     });
 
   });
